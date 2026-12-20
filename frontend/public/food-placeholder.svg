@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <rect width="900" height="600" fill="#183D32"/>
+  <circle cx="450" cy="300" r="205" fill="#FFF8ED"/>
+  <circle cx="450" cy="300" r="165" fill="#E5AE48"/>
+  <circle cx="450" cy="300" r="137" fill="#C65D3B"/>
+  <path d="M383 307c32-72 105-90 159-47-10 53-61 99-139 93" fill="none" stroke="#FFF8ED" stroke-linecap="round" stroke-width="17"/>
+  <path d="M446 353c8-47 41-77 92-85" fill="none" stroke="#183D32" stroke-linecap="round" stroke-width="12"/>
+  <text x="450" y="547" fill="#FFF8ED" font-family="Georgia,serif" font-size="25" text-anchor="middle">Peshawar Food House</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <circle cx="24" cy="24" r="23" fill="#302018"/>
+  <circle cx="24" cy="24" r="17" fill="#FFD600"/>
+  <text x="24" y="31" fill="#302018" font-family="Arial,sans-serif" font-size="17" font-weight="800" text-anchor="middle">PF</text>
+</svg>
